@@ -18,7 +18,7 @@
 *20GB Maxtor
 
 ===Win2k===
-*[ICS Computers SBC-SBX-VE https://theretroweb.com/motherboards/s/ics-sbc-sbx-ve-aviant-single-bx]
+*[https://theretroweb.com/motherboards/s/ics-sbc-sbx-ve-aviant-single-bx ICS Computers SBC-SBX-VE]
 *PICMG 1.0 Single board computer with 440BX Chipset
 *Celeron 733Mhz
 *128MB SD-RAM
