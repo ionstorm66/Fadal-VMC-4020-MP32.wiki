@@ -2,27 +2,27 @@
 32MP is a 88/88HS control with a PC compatible PC inside the pendant. It is connected over a dedicated RS-422 that is COM2 at 38400 baud.
 
 ===DOS/Win95===
-    Intel 486 DX2 66Mhz
-    1x8MB FPM
-    Fadal 1780-0 6 slot ISA backplane
-    Trident TVGA-8900D 256K VGA
-    LGS serial card
-    2GB Maxtor 72004AP
+*Intel 486 DX2 66Mhz
+*1x8MB FPM
+*Fadal 1780-0 6 slot ISA backplane
+*Trident TVGA-8900D 256K VGA
+*LGS serial card
+*2GB Maxtor 72004AP
 
 ===Win98===
-    K6-2 400
-    32MB 16MBx2 EDO
-    Built in serial 422+232
-    Built in CHIPS F65548 VGA
-    3Com 3C509B EtherLink III
-    20GB Maxtor
+*K6-2 400
+*32MB 16MBx2 EDO
+*Built in serial 422+232
+*Built in CHIPS F65548 VGA
+*3Com 3C509B EtherLink III
+*20GB Maxtor
 
 ===Win2k===
-    ICS Computers SBC-SBX-VE https://theretroweb.com/motherboards/s/ics-sbc-sbx-ve-aviant-single-bx
-    PICMG 1.0 Single board computer with 440BX Chipset
-    Celeron 733Mhz
-    128MB SD-RAM
-    Built in dual port 232, external 422 converter built into the breakout
-    PCB-0222 Backplane PCI-5S, PCI-6S will also fit
-    ELE-1446 Maxtor 80GB
+*[ICS Computers SBC-SBX-VE https://theretroweb.com/motherboards/s/ics-sbc-sbx-ve-aviant-single-bx]
+*PICMG 1.0 Single board computer with 440BX Chipset
+*Celeron 733Mhz
+*128MB SD-RAM
+*Built in dual port 232, external 422 converter built into the breakout
+*PCB-0222 Backplane PCI-5S, PCI-6S will also fit
+*ELE-1446 Maxtor 80GB
 
