@@ -1,0 +1,10 @@
+==Motion control==
+
+==MP32 Controller==
+
+===Hardware===
+*[[32MP-PC-Hardware]]
+*[[32MP-Display]]
+===Software===
+*[[Fadal]]
+*[[GIBBSCam]]
